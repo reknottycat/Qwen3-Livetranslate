@@ -190,3 +190,8 @@ WEBSOCKET_TIMEOUT = 60   # 超时时间（秒）
 ---
 
 **注意**：本项目需要阿里云 DashScope API 密钥才能正常工作。请确保在使用前正确配置环境变量。
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
